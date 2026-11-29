@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:18:46.852002Z",
+  "generated_at": "2026-11-29T06:48:46.982783Z",
   "refresh_minutes": 30,
   "totals": {
     "accounts": 3,
@@ -229,7 +229,7 @@
         },
         "retweet": {
           "total": 23,
-          "done": 21,
+          "done": 22,
           "failed": 0
         },
         "tweet": {
@@ -280,6 +280,10 @@
           "like": 7,
           "retweet": 3,
           "tweet": 4
+        },
+        {
+          "date": "2026-11-29",
+          "retweet": 1
         }
       ],
       "campaign": {
@@ -300,14 +304,14 @@
       "engine": {
         "running": true,
         "total_planned": 14,
-        "pending": 14,
-        "executed": 0,
+        "pending": 13,
+        "executed": 1,
         "consecutive_failures": 0,
         "next_action": {
-          "id": "adc62dde-6bde-4dc1-9a40-310874ab2738",
-          "action_type": "retweet",
+          "id": "09d2c75e-ad3b-432b-a92c-68bd79bec74a",
+          "action_type": "like",
           "category": null,
-          "scheduled_time": "2026-11-29T12:14:12.486522"
+          "scheduled_time": "2026-11-29T13:01:39.102611"
         }
       },
       "campaign_status": {
@@ -407,7 +411,7 @@
         },
         {
           "action_type": "retweet",
-          "status": "pending",
+          "status": "done",
           "time": "2026-11-29T12:14:12.486522",
           "category": null,
           "source": "engine"
