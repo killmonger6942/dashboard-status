@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:48:46.806138Z",
+  "generated_at": "2026-11-29T03:18:49.125753Z",
   "refresh_minutes": 30,
   "totals": {
     "accounts": 3,
@@ -233,8 +233,8 @@
           "failed": 0
         },
         "tweet": {
-          "total": 42,
-          "done": 40,
+          "total": 41,
+          "done": 39,
           "failed": 0
         }
       },
@@ -243,7 +243,7 @@
           "date": "2026-11-22",
           "like": 8,
           "retweet": 2,
-          "tweet": 4
+          "tweet": 3
         },
         {
           "date": "2026-11-23",
@@ -632,7 +632,7 @@
         },
         "like": {
           "total": 76,
-          "done": 70,
+          "done": 71,
           "failed": 1
         },
         "reply": {
@@ -693,6 +693,10 @@
           "like": 7,
           "retweet": 2,
           "tweet": 4
+        },
+        {
+          "date": "2026-11-29",
+          "like": 1
         }
       ],
       "campaign": {
@@ -713,14 +717,14 @@
       "engine": {
         "running": true,
         "total_planned": 11,
-        "pending": 11,
-        "executed": 0,
+        "pending": 10,
+        "executed": 1,
         "consecutive_failures": 0,
         "next_action": {
-          "id": "ab0971e6-45d4-4751-90d7-b9785f03b242",
-          "action_type": "like",
+          "id": "085654cf-4364-4f32-b148-5e3ad1df131f",
+          "action_type": "reply",
           "category": null,
-          "scheduled_time": "2026-11-29T08:24:36.855950"
+          "scheduled_time": "2026-11-29T09:23:18.420625"
         }
       },
       "campaign_status": {
@@ -799,7 +803,7 @@
         },
         {
           "action_type": "like",
-          "status": "pending",
+          "status": "done",
           "time": "2026-11-29T08:24:36.855950",
           "category": null,
           "source": "engine"
@@ -1094,14 +1098,14 @@
       "engine": {
         "running": true,
         "total_planned": 13,
-        "pending": 12,
-        "executed": 1,
+        "pending": 11,
+        "executed": 2,
         "consecutive_failures": 3,
         "next_action": {
-          "id": "15021cb7-3249-4e91-98b2-4c347351481f",
-          "action_type": "like",
+          "id": "03200f97-6bd7-4e6d-af78-fe811965123c",
+          "action_type": "retweet",
           "category": null,
-          "scheduled_time": "2026-11-29T08:27:40.165764"
+          "scheduled_time": "2026-11-29T09:12:58.446848"
         }
       },
       "campaign_status": {
