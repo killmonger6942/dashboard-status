@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:48:46.885434Z",
+  "generated_at": "2026-11-30T04:18:46.806603Z",
   "refresh_minutes": 30,
   "totals": {
     "accounts": 3,
@@ -219,7 +219,7 @@
         },
         "like": {
           "total": 85,
-          "done": 74,
+          "done": 75,
           "failed": 1
         },
         "reply": {
@@ -233,8 +233,8 @@
           "failed": 0
         },
         "tweet": {
-          "total": 42,
-          "done": 39,
+          "total": 43,
+          "done": 41,
           "failed": 0
         }
       },
@@ -283,7 +283,8 @@
         },
         {
           "date": "2026-11-30",
-          "like": 1
+          "like": 2,
+          "tweet": 2
         }
       ],
       "campaign": {
@@ -304,14 +305,14 @@
       "engine": {
         "running": true,
         "total_planned": 18,
-        "pending": 17,
-        "executed": 1,
+        "pending": 15,
+        "executed": 3,
         "consecutive_failures": 0,
         "next_action": {
-          "id": "0c873a1a-4437-4c41-8bd2-b05c7caee68e",
-          "action_type": "tweet",
-          "category": "tip",
-          "scheduled_time": "2026-11-30T09:41:11.837718"
+          "id": "4a375e6b-3a75-4856-b61e-9024717736c3",
+          "action_type": "like",
+          "category": null,
+          "scheduled_time": "2026-11-30T12:05:25.466529"
         }
       },
       "campaign_status": {
@@ -651,7 +652,7 @@
         },
         "tweet": {
           "total": 37,
-          "done": 34,
+          "done": 35,
           "failed": 0
         }
       },
@@ -660,7 +661,7 @@
           "date": "2026-11-23",
           "like": 9,
           "retweet": 4,
-          "tweet": 8
+          "tweet": 7
         },
         {
           "date": "2026-11-24",
@@ -697,6 +698,10 @@
           "like": 5,
           "retweet": 2,
           "tweet": 4
+        },
+        {
+          "date": "2026-11-30",
+          "tweet": 2
         }
       ],
       "campaign": {
@@ -717,14 +722,14 @@
       "engine": {
         "running": true,
         "total_planned": 23,
-        "pending": 22,
-        "executed": 1,
-        "consecutive_failures": 1,
+        "pending": 21,
+        "executed": 2,
+        "consecutive_failures": 0,
         "next_action": {
-          "id": "c03ebd35-3c32-4cf5-8816-76a63c5a4c87",
-          "action_type": "tweet",
-          "category": "question",
-          "scheduled_time": "2026-11-30T09:35:28.003934"
+          "id": "5ef0fa2b-4736-42aa-afd5-dea7343b43fc",
+          "action_type": "like",
+          "category": null,
+          "scheduled_time": "2026-11-30T09:50:37.050149"
         }
       },
       "campaign_status": {
@@ -1063,7 +1068,7 @@
           "failed": 0
         },
         "tweet": {
-          "total": 25,
+          "total": 24,
           "done": 0,
           "failed": 1
         }
