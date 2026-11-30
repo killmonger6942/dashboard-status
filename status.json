@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:48:46.822595Z",
+  "generated_at": "2026-11-30T11:18:49.345055Z",
   "refresh_minutes": 30,
   "totals": {
     "accounts": 3,
@@ -219,7 +219,7 @@
         },
         "like": {
           "total": 81,
-          "done": 75,
+          "done": 77,
           "failed": 1
         },
         "reply": {
@@ -233,8 +233,8 @@
           "failed": 0
         },
         "tweet": {
-          "total": 42,
-          "done": 41,
+          "total": 43,
+          "done": 43,
           "failed": 0
         }
       },
@@ -283,9 +283,9 @@
         },
         {
           "date": "2026-11-30",
-          "like": 6,
+          "like": 8,
           "retweet": 2,
-          "tweet": 4
+          "tweet": 6
         }
       ],
       "campaign": {
@@ -306,14 +306,14 @@
       "engine": {
         "running": true,
         "total_planned": 18,
-        "pending": 7,
-        "executed": 11,
-        "consecutive_failures": 1,
+        "pending": 4,
+        "executed": 14,
+        "consecutive_failures": 0,
         "next_action": {
-          "id": "d7346ba4-fe40-435b-a169-4444b5b2876b",
-          "action_type": "tweet",
-          "category": "hot_take",
-          "scheduled_time": "2026-11-30T16:21:25.883629"
+          "id": "db7e9da5-8f6b-417f-90c7-0ec96f46dc93",
+          "action_type": "like",
+          "category": null,
+          "scheduled_time": "2026-11-30T19:42:09.455354"
         }
       },
       "campaign_status": {
@@ -350,21 +350,21 @@
         },
         {
           "action_type": "like",
-          "status": "pending",
+          "status": "done",
           "time": "2026-11-30T16:43:48.118329",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "like",
-          "status": "pending",
+          "status": "done",
           "time": "2026-11-30T16:38:54.825380",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "tweet",
-          "status": "pending",
+          "status": "done",
           "time": "2026-11-30T16:21:25.883629",
           "category": "hot_take",
           "source": "engine"
@@ -1095,14 +1095,14 @@
       "engine": {
         "running": true,
         "total_planned": 16,
-        "pending": 5,
-        "executed": 11,
+        "pending": 2,
+        "executed": 14,
         "consecutive_failures": 3,
         "next_action": {
-          "id": "30d3a336-a3c2-44e5-b2b8-692e0c883fb7",
-          "action_type": "like",
-          "category": null,
-          "scheduled_time": "2026-11-30T16:33:17.638816"
+          "id": "e652147e-cf60-48f9-9da2-614fe3604858",
+          "action_type": "tweet",
+          "category": "tip",
+          "scheduled_time": "2026-11-30T16:54:07.146987"
         }
       },
       "campaign_status": {
