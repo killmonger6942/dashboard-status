@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:48:46.879185Z",
+  "generated_at": "2026-11-30T07:18:48.035487Z",
   "refresh_minutes": 30,
   "totals": {
     "accounts": 3,
@@ -233,8 +233,8 @@
           "failed": 0
         },
         "tweet": {
-          "total": 43,
-          "done": 41,
+          "total": 44,
+          "done": 43,
           "failed": 0
         }
       },
@@ -285,7 +285,7 @@
           "date": "2026-11-30",
           "like": 3,
           "retweet": 1,
-          "tweet": 2
+          "tweet": 4
         }
       ],
       "campaign": {
@@ -306,14 +306,14 @@
       "engine": {
         "running": true,
         "total_planned": 18,
-        "pending": 13,
-        "executed": 5,
+        "pending": 12,
+        "executed": 6,
         "consecutive_failures": 0,
         "next_action": {
-          "id": "d35a301f-6b54-4a63-aafd-3e5c138adf6c",
-          "action_type": "tweet",
-          "category": "opinion",
-          "scheduled_time": "2026-11-30T12:20:15.635498"
+          "id": "280b77ab-7c63-4ee0-a638-41e2ae2cbb39",
+          "action_type": "like",
+          "category": null,
+          "scheduled_time": "2026-11-30T12:59:19.387838"
         }
       },
       "campaign_status": {
@@ -406,7 +406,7 @@
         },
         {
           "action_type": "tweet",
-          "status": "pending",
+          "status": "done",
           "time": "2026-11-30T12:20:15.635498",
           "category": "opinion",
           "source": "engine"
@@ -644,7 +644,7 @@
         "reply": {
           "total": 17,
           "done": 0,
-          "failed": 15
+          "failed": 16
         },
         "retweet": {
           "total": 20,
@@ -652,8 +652,8 @@
           "failed": 0
         },
         "tweet": {
-          "total": 36,
-          "done": 34,
+          "total": 35,
+          "done": 33,
           "failed": 0
         }
       },
@@ -662,7 +662,7 @@
           "date": "2026-11-23",
           "like": 9,
           "retweet": 4,
-          "tweet": 6
+          "tweet": 5
         },
         {
           "date": "2026-11-24",
@@ -725,14 +725,14 @@
       "engine": {
         "running": true,
         "total_planned": 23,
-        "pending": 18,
-        "executed": 5,
-        "consecutive_failures": 0,
+        "pending": 17,
+        "executed": 6,
+        "consecutive_failures": 1,
         "next_action": {
-          "id": "e3048c04-8498-4ae5-a643-79d05b6a8038",
-          "action_type": "reply",
+          "id": "0460459e-e2bc-4a4e-bee9-42bb4ba19921",
+          "action_type": "like",
           "category": null,
-          "scheduled_time": "2026-11-30T12:46:39.253582"
+          "scheduled_time": "2026-11-30T13:18:27.977526"
         }
       },
       "campaign_status": {
@@ -1101,14 +1101,14 @@
       "engine": {
         "running": true,
         "total_planned": 16,
-        "pending": 12,
-        "executed": 4,
+        "pending": 11,
+        "executed": 5,
         "consecutive_failures": 3,
         "next_action": {
-          "id": "fabb4486-9036-4f3a-b266-2e72d34e32c7",
-          "action_type": "reply",
-          "category": null,
-          "scheduled_time": "2026-11-30T12:32:28.119447"
+          "id": "9abb2e82-1e74-40e3-8636-b91d58a0461c",
+          "action_type": "tweet",
+          "category": "relatable",
+          "scheduled_time": "2026-11-30T12:58:32.409919"
         }
       },
       "campaign_status": {
