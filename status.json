@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:48:46.908309Z",
+  "generated_at": "2026-11-30T16:18:46.806802Z",
   "refresh_minutes": 30,
   "totals": {
     "accounts": 3,
@@ -218,7 +218,7 @@
           "failed": 1
         },
         "like": {
-          "total": 80,
+          "total": 79,
           "done": 78,
           "failed": 1
         },
@@ -241,7 +241,7 @@
       "timeline": [
         {
           "date": "2026-11-23",
-          "like": 8,
+          "like": 7,
           "tweet": 2
         },
         {
@@ -282,7 +282,7 @@
         },
         {
           "date": "2026-11-30",
-          "like": 10,
+          "like": 11,
           "retweet": 2,
           "tweet": 6
         }
@@ -305,15 +305,10 @@
       "engine": {
         "running": true,
         "total_planned": 18,
-        "pending": 1,
-        "executed": 17,
+        "pending": 0,
+        "executed": 18,
         "consecutive_failures": 0,
-        "next_action": {
-          "id": "4b3da25f-5ce1-4149-bfb3-9d03c0fbe06a",
-          "action_type": "like",
-          "category": null,
-          "scheduled_time": "2026-11-30T21:23:33.409828"
-        }
+        "next_action": null
       },
       "campaign_status": {
         "running": false
@@ -321,7 +316,7 @@
       "recent": [
         {
           "action_type": "like",
-          "status": "pending",
+          "status": "done",
           "time": "2026-11-30T21:23:33.409828",
           "category": null,
           "source": "engine"
@@ -636,8 +631,8 @@
           "failed": 3
         },
         "like": {
-          "total": 73,
-          "done": 71,
+          "total": 71,
+          "done": 70,
           "failed": 1
         },
         "reply": {
@@ -651,15 +646,14 @@
           "failed": 0
         },
         "tweet": {
-          "total": 31,
-          "done": 30,
+          "total": 32,
+          "done": 32,
           "failed": 0
         }
       },
       "timeline": [
         {
           "date": "2026-11-23",
-          "like": 2,
           "retweet": 4
         },
         {
@@ -700,9 +694,9 @@
         },
         {
           "date": "2026-11-30",
-          "like": 11,
+          "like": 12,
           "retweet": 4,
-          "tweet": 4
+          "tweet": 6
         }
       ],
       "campaign": {
@@ -723,15 +717,10 @@
       "engine": {
         "running": true,
         "total_planned": 23,
-        "pending": 2,
-        "executed": 21,
+        "pending": 0,
+        "executed": 23,
         "consecutive_failures": 0,
-        "next_action": {
-          "id": "8b988b71-ccd9-4762-9365-4e7fafc8d7bd",
-          "action_type": "like",
-          "category": null,
-          "scheduled_time": "2026-11-30T21:36:07.975061"
-        }
+        "next_action": null
       },
       "campaign_status": {
         "running": false
@@ -739,14 +728,14 @@
       "recent": [
         {
           "action_type": "tweet",
-          "status": "pending",
+          "status": "done",
           "time": "2026-11-30T21:44:33.216481",
           "category": "question",
           "source": "engine"
         },
         {
           "action_type": "like",
-          "status": "pending",
+          "status": "done",
           "time": "2026-11-30T21:36:07.975061",
           "category": null,
           "source": "engine"
@@ -822,6 +811,13 @@
           "source": "engine"
         },
         {
+          "action_type": "tweet",
+          "status": "done",
+          "time": "2026-11-30T16:15:12.095056",
+          "category": null,
+          "source": "manual"
+        },
+        {
           "action_type": "like",
           "status": "done",
           "time": "2026-11-30T16:04:38.694249",
@@ -834,13 +830,6 @@
           "time": "2026-11-30T15:58:05.815922",
           "category": null,
           "source": "engine"
-        },
-        {
-          "action_type": "tweet",
-          "status": "done",
-          "time": "2026-11-30T14:47:28.205004",
-          "category": null,
-          "source": "manual"
         }
       ]
     },
@@ -1069,7 +1058,7 @@
           "failed": 0
         },
         "tweet": {
-          "total": 23,
+          "total": 22,
           "done": 0,
           "failed": 0
         }
