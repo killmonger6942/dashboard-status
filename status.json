@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:48:46.979319Z",
+  "generated_at": "2026-12-01T15:19:00.410662Z",
   "refresh_minutes": 30,
   "totals": {
     "accounts": 3,
@@ -219,13 +219,13 @@
         },
         "like": {
           "total": 82,
-          "done": 77,
+          "done": 79,
           "failed": 1
         },
         "reply": {
           "total": 18,
           "done": 0,
-          "failed": 17
+          "failed": 18
         },
         "retweet": {
           "total": 22,
@@ -283,7 +283,7 @@
         },
         {
           "date": "2026-12-01",
-          "like": 11,
+          "like": 13,
           "retweet": 4,
           "tweet": 4
         }
@@ -306,14 +306,14 @@
       "engine": {
         "running": true,
         "total_planned": 22,
-        "pending": 5,
-        "executed": 17,
+        "pending": 2,
+        "executed": 20,
         "consecutive_failures": 0,
         "next_action": {
-          "id": "6553320f-1b40-43a9-a49d-0e07dc3993c5",
+          "id": "f081a383-4c94-49ef-8c9d-5f12e2997785",
           "action_type": "like",
           "category": null,
-          "scheduled_time": "2026-12-01T20:37:46.737186"
+          "scheduled_time": "2026-12-01T20:51:11.345880"
         }
       },
       "campaign_status": {
@@ -336,21 +336,21 @@
         },
         {
           "action_type": "like",
-          "status": "pending",
+          "status": "done",
           "time": "2026-12-01T20:47:08.345880",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "reply",
-          "status": "pending",
+          "status": "failed",
           "time": "2026-12-01T20:42:37.345880",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "like",
-          "status": "pending",
+          "status": "done",
           "time": "2026-12-01T20:37:46.737186",
           "category": null,
           "source": "engine"
@@ -1095,14 +1095,14 @@
       "engine": {
         "running": true,
         "total_planned": 19,
-        "pending": 2,
-        "executed": 17,
+        "pending": 1,
+        "executed": 18,
         "consecutive_failures": 3,
         "next_action": {
-          "id": "091bcad9-98a7-4a86-b50c-04b3f328ffdd",
-          "action_type": "retweet",
+          "id": "77c68ebc-e598-4e02-8735-5a4ad971a477",
+          "action_type": "follow",
           "category": null,
-          "scheduled_time": "2026-12-01T20:33:34.555754"
+          "scheduled_time": "2026-12-01T21:16:27.052596"
         }
       },
       "campaign_status": {
