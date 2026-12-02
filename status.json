@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:48:47.011744Z",
+  "generated_at": "2026-12-02T11:18:57.925162Z",
   "refresh_minutes": 30,
   "totals": {
     "accounts": 3,
@@ -653,7 +653,7 @@
         },
         "tweet": {
           "total": 38,
-          "done": 35,
+          "done": 36,
           "failed": 0
         }
       },
@@ -662,7 +662,7 @@
           "date": "2026-11-25",
           "like": 9,
           "retweet": 1,
-          "tweet": 5
+          "tweet": 4
         },
         {
           "date": "2026-11-26",
@@ -704,7 +704,7 @@
           "date": "2026-12-02",
           "like": 5,
           "retweet": 3,
-          "tweet": 2
+          "tweet": 4
         }
       ],
       "campaign": {
@@ -725,14 +725,14 @@
       "engine": {
         "running": true,
         "total_planned": 20,
-        "pending": 9,
-        "executed": 11,
+        "pending": 8,
+        "executed": 12,
         "consecutive_failures": 0,
         "next_action": {
-          "id": "042a4a85-b8eb-43d1-b984-5fea3e5f4c2d",
-          "action_type": "tweet",
-          "category": "question",
-          "scheduled_time": "2026-12-02T16:23:12.892359"
+          "id": "fba7d111-823d-483c-be3c-472544b3b69f",
+          "action_type": "like",
+          "category": null,
+          "scheduled_time": "2026-12-02T17:14:43.593337"
         }
       },
       "campaign_status": {
@@ -797,7 +797,7 @@
         },
         {
           "action_type": "tweet",
-          "status": "pending",
+          "status": "done",
           "time": "2026-12-02T16:23:12.892359",
           "category": "question",
           "source": "engine"
