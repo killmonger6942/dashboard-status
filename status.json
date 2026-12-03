@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:18:46.863685Z",
+  "generated_at": "2026-12-03T01:48:46.847976Z",
   "refresh_minutes": 30,
   "totals": {
     "accounts": 3,
@@ -213,22 +213,22 @@
       },
       "actions_7d": {
         "like": {
-          "total": 76,
+          "total": 84,
           "done": 75,
           "failed": 1
         },
         "reply": {
-          "total": 15,
+          "total": 17,
           "done": 0,
           "failed": 15
         },
         "retweet": {
-          "total": 20,
+          "total": 25,
           "done": 20,
           "failed": 0
         },
         "tweet": {
-          "total": 32,
+          "total": 36,
           "done": 32,
           "failed": 0
         }
@@ -294,118 +294,123 @@
       },
       "engine": {
         "running": true,
-        "total_planned": 18,
-        "pending": 0,
-        "executed": 18,
+        "total_planned": 19,
+        "pending": 19,
+        "executed": 0,
         "consecutive_failures": 0,
-        "next_action": null
+        "next_action": {
+          "id": "e78dd488-d86e-4691-a6ee-cf89a8ea5302",
+          "action_type": "reply",
+          "category": null,
+          "scheduled_time": "2026-12-03T08:13:40.931929"
+        }
       },
       "campaign_status": {
         "running": false
       },
       "recent": [
         {
-          "action_type": "like",
-          "status": "done",
-          "time": "2026-12-02T21:27:47.669444",
+          "action_type": "retweet",
+          "status": "pending",
+          "time": "2026-12-03T21:40:47.684837",
           "category": null,
           "source": "engine"
         },
         {
-          "action_type": "like",
-          "status": "done",
-          "time": "2026-12-02T20:59:22.427565",
+          "action_type": "retweet",
+          "status": "pending",
+          "time": "2026-12-03T21:22:00.659405",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "retweet",
+          "status": "pending",
+          "time": "2026-12-03T20:15:48.413136",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "tweet",
-          "status": "done",
-          "time": "2026-12-02T19:57:11.097421",
-          "category": "relatable",
+          "status": "pending",
+          "time": "2026-12-03T19:48:51.080929",
+          "category": "meta",
           "source": "engine"
         },
         {
-          "action_type": "like",
-          "status": "done",
-          "time": "2026-12-02T16:09:59.103204",
+          "action_type": "retweet",
+          "status": "pending",
+          "time": "2026-12-03T17:12:28.404901",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "reply",
-          "status": "failed",
-          "time": "2026-12-02T16:06:08.103204",
+          "status": "pending",
+          "time": "2026-12-03T16:56:32.640049",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "like",
-          "status": "done",
-          "time": "2026-12-02T16:00:15.270290",
+          "status": "pending",
+          "time": "2026-12-03T16:03:17.628131",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "like",
-          "status": "done",
-          "time": "2026-12-02T15:51:16.393634",
+          "status": "pending",
+          "time": "2026-12-03T15:42:51.387528",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "like",
+          "status": "pending",
+          "time": "2026-12-03T13:47:44.869356",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "tweet",
-          "status": "done",
-          "time": "2026-12-02T14:27:57.362140",
-          "category": null,
-          "source": "manual"
-        },
-        {
-          "action_type": "retweet",
-          "status": "done",
-          "time": "2026-12-02T13:39:32.646065",
-          "category": null,
+          "status": "pending",
+          "time": "2026-12-03T13:43:30.947033",
+          "category": "bangalore",
           "source": "engine"
         },
         {
           "action_type": "like",
-          "status": "done",
-          "time": "2026-12-02T13:35:54.963372",
-          "category": null,
-          "source": "engine"
-        },
-        {
-          "action_type": "retweet",
-          "status": "done",
-          "time": "2026-12-02T13:11:24.711074",
-          "category": null,
-          "source": "engine"
-        },
-        {
-          "action_type": "reply",
-          "status": "failed",
-          "time": "2026-12-02T13:02:34.155927",
+          "status": "pending",
+          "time": "2026-12-03T13:40:28.399537",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "tweet",
-          "status": "done",
-          "time": "2026-12-02T12:37:49.198512",
-          "category": "opinion",
+          "status": "pending",
+          "time": "2026-12-03T13:33:16.644425",
+          "category": "daily_life",
+          "source": "engine"
+        },
+        {
+          "action_type": "like",
+          "status": "pending",
+          "time": "2026-12-03T13:07:05.816753",
+          "category": null,
           "source": "engine"
         },
         {
           "action_type": "retweet",
-          "status": "done",
-          "time": "2026-12-02T12:31:53.957074",
+          "status": "pending",
+          "time": "2026-12-03T12:50:54.192809",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "like",
-          "status": "done",
-          "time": "2026-12-02T12:23:36.527819",
+          "status": "pending",
+          "time": "2026-12-03T12:13:21.760499",
           "category": null,
           "source": "engine"
         }
@@ -621,22 +626,22 @@
           "failed": 1
         },
         "like": {
-          "total": 66,
+          "total": 74,
           "done": 65,
           "failed": 1
         },
         "reply": {
-          "total": 14,
+          "total": 16,
           "done": 0,
           "failed": 14
         },
         "retweet": {
-          "total": 18,
+          "total": 23,
           "done": 18,
           "failed": 0
         },
         "tweet": {
-          "total": 36,
+          "total": 40,
           "done": 36,
           "failed": 0
         }
@@ -702,118 +707,123 @@
       },
       "engine": {
         "running": true,
-        "total_planned": 20,
-        "pending": 0,
-        "executed": 20,
+        "total_planned": 19,
+        "pending": 19,
+        "executed": 0,
         "consecutive_failures": 1,
-        "next_action": null
+        "next_action": {
+          "id": "3fd1a0d2-fdf8-446d-8475-63a2702b2884",
+          "action_type": "retweet",
+          "category": null,
+          "scheduled_time": "2026-12-03T08:31:48.854357"
+        }
       },
       "campaign_status": {
         "running": false
       },
       "recent": [
         {
-          "action_type": "reply",
-          "status": "failed",
-          "time": "2026-12-02T21:37:17.602661",
-          "category": null,
-          "source": "engine"
-        },
-        {
           "action_type": "like",
-          "status": "done",
-          "time": "2026-12-02T21:33:03.602661",
-          "category": null,
-          "source": "engine"
-        },
-        {
-          "action_type": "like",
-          "status": "done",
-          "time": "2026-12-02T21:28:35.602661",
-          "category": null,
-          "source": "engine"
-        },
-        {
-          "action_type": "like",
-          "status": "done",
-          "time": "2026-12-02T21:24:18.602661",
+          "status": "pending",
+          "time": "2026-12-03T21:15:45.911809",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "tweet",
-          "status": "done",
-          "time": "2026-12-02T20:14:39.039082",
-          "category": "coffee",
-          "source": "engine"
-        },
-        {
-          "action_type": "tweet",
-          "status": "done",
-          "time": "2026-12-02T20:06:15.670102",
-          "category": "food_life",
+          "status": "pending",
+          "time": "2026-12-03T21:04:20.779649",
+          "category": "tip",
           "source": "engine"
         },
         {
           "action_type": "like",
-          "status": "done",
-          "time": "2026-12-02T19:45:27.122320",
+          "status": "pending",
+          "time": "2026-12-03T20:29:54.530735",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "like",
-          "status": "done",
-          "time": "2026-12-02T17:14:43.593337",
-          "category": null,
-          "source": "engine"
-        },
-        {
-          "action_type": "tweet",
-          "status": "done",
-          "time": "2026-12-02T16:23:12.892359",
-          "category": "question",
-          "source": "engine"
-        },
-        {
-          "action_type": "tweet",
-          "status": "done",
-          "time": "2026-12-02T14:45:08.744970",
-          "category": null,
-          "source": "manual"
-        },
-        {
-          "action_type": "tweet",
-          "status": "done",
-          "time": "2026-12-02T14:36:44.855524",
-          "category": null,
-          "source": "manual"
-        },
-        {
-          "action_type": "like",
-          "status": "done",
-          "time": "2026-12-02T13:47:53.169244",
-          "category": null,
-          "source": "engine"
-        },
-        {
-          "action_type": "like",
-          "status": "done",
-          "time": "2026-12-02T13:43:11.169244",
+          "status": "pending",
+          "time": "2026-12-03T19:58:35.746683",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "reply",
-          "status": "failed",
-          "time": "2026-12-02T13:19:13.383079",
+          "status": "pending",
+          "time": "2026-12-03T16:17:35.097149",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "like",
-          "status": "done",
-          "time": "2026-12-02T13:04:30.001143",
+          "status": "pending",
+          "time": "2026-12-03T16:13:12.139759",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "tweet",
+          "status": "pending",
+          "time": "2026-12-03T16:08:46.370219",
+          "category": "tip",
+          "source": "engine"
+        },
+        {
+          "action_type": "like",
+          "status": "pending",
+          "time": "2026-12-03T15:58:43.571806",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "tweet",
+          "status": "pending",
+          "time": "2026-12-03T15:45:24.833245",
+          "category": "humor",
+          "source": "engine"
+        },
+        {
+          "action_type": "retweet",
+          "status": "pending",
+          "time": "2026-12-03T15:40:59.364602",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "like",
+          "status": "pending",
+          "time": "2026-12-03T13:00:10.133869",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "reply",
+          "status": "pending",
+          "time": "2026-12-03T12:12:17.684052",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "like",
+          "status": "pending",
+          "time": "2026-12-03T12:00:03.138796",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "retweet",
+          "status": "pending",
+          "time": "2026-12-03T10:04:56.221591",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "like",
+          "status": "pending",
+          "time": "2026-12-03T09:23:12.252264",
           "category": null,
           "source": "engine"
         }
@@ -1024,27 +1034,27 @@
       },
       "actions_7d": {
         "follow": {
-          "total": 1,
+          "total": 2,
           "done": 0,
           "failed": 0
         },
         "like": {
-          "total": 62,
+          "total": 77,
           "done": 0,
           "failed": 0
         },
         "reply": {
-          "total": 11,
+          "total": 12,
           "done": 0,
           "failed": 0
         },
         "retweet": {
-          "total": 23,
+          "total": 28,
           "done": 0,
           "failed": 0
         },
         "tweet": {
-          "total": 19,
+          "total": 21,
           "done": 0,
           "failed": 0
         }
@@ -1067,118 +1077,123 @@
       },
       "engine": {
         "running": true,
-        "total_planned": 20,
-        "pending": 0,
-        "executed": 20,
+        "total_planned": 24,
+        "pending": 24,
+        "executed": 0,
         "consecutive_failures": 3,
-        "next_action": null
+        "next_action": {
+          "id": "27890f40-0bca-4a95-bff4-1b8403b8e31d",
+          "action_type": "retweet",
+          "category": null,
+          "scheduled_time": "2026-12-03T09:21:25.348821"
+        }
       },
       "campaign_status": {
         "running": false
       },
       "recent": [
         {
+          "action_type": "like",
+          "status": "pending",
+          "time": "2026-12-03T21:31:49.110215",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "like",
+          "status": "pending",
+          "time": "2026-12-03T21:28:38.110215",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "like",
+          "status": "pending",
+          "time": "2026-12-03T21:24:24.978010",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "like",
+          "status": "pending",
+          "time": "2026-12-03T21:10:41.705284",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "follow",
+          "status": "pending",
+          "time": "2026-12-03T20:12:32.006149",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "like",
+          "status": "pending",
+          "time": "2026-12-03T19:52:43.543405",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "like",
+          "status": "pending",
+          "time": "2026-12-03T19:47:38.734899",
+          "category": null,
+          "source": "engine"
+        },
+        {
+          "action_type": "like",
+          "status": "pending",
+          "time": "2026-12-03T19:38:14.598485",
+          "category": null,
+          "source": "engine"
+        },
+        {
           "action_type": "retweet",
           "status": "pending",
-          "time": "2026-12-02T21:39:35.025765",
-          "category": null,
-          "source": "engine"
-        },
-        {
-          "action_type": "like",
-          "status": "pending",
-          "time": "2026-12-02T21:34:06.887198",
-          "category": null,
-          "source": "engine"
-        },
-        {
-          "action_type": "like",
-          "status": "pending",
-          "time": "2026-12-02T20:45:03.873830",
-          "category": null,
-          "source": "engine"
-        },
-        {
-          "action_type": "like",
-          "status": "pending",
-          "time": "2026-12-02T20:41:00.873830",
+          "time": "2026-12-03T16:45:36.766749",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "retweet",
           "status": "pending",
-          "time": "2026-12-02T20:23:48.382580",
+          "time": "2026-12-03T16:31:13.322826",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "like",
           "status": "pending",
-          "time": "2026-12-02T20:10:27.576311",
+          "time": "2026-12-03T16:12:52.738467",
           "category": null,
           "source": "engine"
         },
         {
-          "action_type": "tweet",
+          "action_type": "like",
           "status": "pending",
-          "time": "2026-12-02T20:00:58.713441",
-          "category": "nostalgia",
-          "source": "engine"
-        },
-        {
-          "action_type": "retweet",
-          "status": "pending",
-          "time": "2026-12-02T19:49:19.999551",
+          "time": "2026-12-03T15:44:48.386639",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "retweet",
           "status": "pending",
-          "time": "2026-12-02T16:06:57.167295",
-          "category": null,
-          "source": "engine"
-        },
-        {
-          "action_type": "tweet",
-          "status": "pending",
-          "time": "2026-12-02T16:03:47.966524",
-          "category": "question",
-          "source": "engine"
-        },
-        {
-          "action_type": "reply",
-          "status": "pending",
-          "time": "2026-12-02T15:59:09.966524",
+          "time": "2026-12-03T15:31:14.642651",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "like",
           "status": "pending",
-          "time": "2026-12-02T15:54:10.966524",
+          "time": "2026-12-03T13:37:57.001513",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "like",
           "status": "pending",
-          "time": "2026-12-02T15:32:25.036186",
-          "category": null,
-          "source": "engine"
-        },
-        {
-          "action_type": "like",
-          "status": "pending",
-          "time": "2026-12-02T12:19:38.210812",
-          "category": null,
-          "source": "engine"
-        },
-        {
-          "action_type": "reply",
-          "status": "pending",
-          "time": "2026-12-02T12:03:55.299297",
+          "time": "2026-12-03T12:56:30.537585",
           "category": null,
           "source": "engine"
         }
