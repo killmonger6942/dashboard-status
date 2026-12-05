@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:30:40.537139Z",
+  "generated_at": "2026-12-05T12:00:40.543422Z",
   "refresh_minutes": 30,
   "totals": {
     "accounts": 3,
@@ -647,7 +647,7 @@
         },
         "retweet": {
           "total": 29,
-          "done": 21,
+          "done": 22,
           "failed": 3
         },
         "tweet": {
@@ -702,7 +702,7 @@
         {
           "date": "2026-12-05",
           "like": 7,
-          "retweet": 1,
+          "retweet": 2,
           "tweet": 2
         }
       ],
@@ -724,14 +724,14 @@
       "engine": {
         "running": true,
         "total_planned": 14,
-        "pending": 4,
-        "executed": 10,
-        "consecutive_failures": 1,
+        "pending": 3,
+        "executed": 11,
+        "consecutive_failures": 0,
         "next_action": {
-          "id": "7cac713b-903a-4e30-bfb4-713fd233eb7f",
-          "action_type": "retweet",
+          "id": "c9f852a8-217c-4957-90ae-cd9445706e59",
+          "action_type": "like",
           "category": null,
-          "scheduled_time": "2026-12-05T17:05:51.268613"
+          "scheduled_time": "2026-12-05T20:45:46.729846"
         }
       },
       "campaign_status": {
@@ -761,7 +761,7 @@
         },
         {
           "action_type": "retweet",
-          "status": "pending",
+          "status": "done",
           "time": "2026-12-05T17:05:51.268613",
           "category": null,
           "source": "engine"
@@ -1056,7 +1056,7 @@
         },
         "like": {
           "total": 92,
-          "done": 5,
+          "done": 6,
           "failed": 0
         },
         "reply": {
@@ -1078,7 +1078,7 @@
       "timeline": [
         {
           "date": "2026-12-05",
-          "like": 5,
+          "like": 6,
           "retweet": 1
         }
       ],
@@ -1100,15 +1100,10 @@
       "engine": {
         "running": true,
         "total_planned": 10,
-        "pending": 1,
-        "executed": 9,
-        "consecutive_failures": 1,
-        "next_action": {
-          "id": "1e9348d5-6a4a-48c2-b6e1-f45efa8d7591",
-          "action_type": "like",
-          "category": null,
-          "scheduled_time": "2026-12-05T17:09:06.439182"
-        }
+        "pending": 0,
+        "executed": 10,
+        "consecutive_failures": 0,
+        "next_action": null
       },
       "campaign_status": {
         "running": false
@@ -1116,7 +1111,7 @@
       "recent": [
         {
           "action_type": "like",
-          "status": "pending",
+          "status": "done",
           "time": "2026-12-05T17:09:06.439182",
           "category": null,
           "source": "engine"
