@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:30:40.525197Z",
+  "generated_at": "2026-12-05T07:00:40.521477Z",
   "refresh_minutes": 30,
   "totals": {
     "accounts": 3,
@@ -233,8 +233,8 @@
           "failed": 1
         },
         "tweet": {
-          "total": 38,
-          "done": 34,
+          "total": 39,
+          "done": 36,
           "failed": 0
         }
       },
@@ -283,7 +283,8 @@
         {
           "date": "2026-12-05",
           "like": 1,
-          "retweet": 1
+          "retweet": 1,
+          "tweet": 2
         }
       ],
       "campaign": {
@@ -304,14 +305,14 @@
       "engine": {
         "running": true,
         "total_planned": 10,
-        "pending": 8,
-        "executed": 2,
+        "pending": 7,
+        "executed": 3,
         "consecutive_failures": 0,
         "next_action": {
-          "id": "0acda1f7-1662-478e-b093-dddc7ee28ac7",
-          "action_type": "tweet",
-          "category": "meta",
-          "scheduled_time": "2026-12-05T12:02:10.935374"
+          "id": "65dcf39e-8cd5-43a5-b136-1691d6fa5184",
+          "action_type": "reply",
+          "category": null,
+          "scheduled_time": "2026-12-05T13:12:34.831543"
         }
       },
       "campaign_status": {
@@ -369,7 +370,7 @@
         },
         {
           "action_type": "tweet",
-          "status": "pending",
+          "status": "done",
           "time": "2026-12-05T12:02:10.935374",
           "category": "meta",
           "source": "engine"
@@ -387,6 +388,13 @@
           "time": "2026-12-05T08:37:45.806184",
           "category": null,
           "source": "engine"
+        },
+        {
+          "action_type": "tweet",
+          "status": "done",
+          "time": "2026-12-05T06:32:36.474626",
+          "category": null,
+          "source": "manual"
         },
         {
           "action_type": "retweet",
@@ -413,13 +421,6 @@
           "action_type": "like",
           "status": "pending",
           "time": "2026-12-04T21:05:59.485184",
-          "category": null,
-          "source": "engine"
-        },
-        {
-          "action_type": "like",
-          "status": "pending",
-          "time": "2026-12-04T20:58:00.758748",
           "category": null,
           "source": "engine"
         }
