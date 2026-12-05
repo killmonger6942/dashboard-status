@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:30:40.546735Z",
+  "generated_at": "2026-12-05T16:00:40.524097Z",
   "refresh_minutes": 30,
   "totals": {
     "accounts": 3,
@@ -218,8 +218,8 @@
           "failed": 0
         },
         "like": {
-          "total": 88,
-          "done": 68,
+          "total": 87,
+          "done": 67,
           "failed": 2
         },
         "reply": {
@@ -233,16 +233,15 @@
           "failed": 1
         },
         "tweet": {
-          "total": 37,
-          "done": 35,
+          "total": 36,
+          "done": 34,
           "failed": 0
         }
       },
       "timeline": [
         {
           "date": "2026-11-28",
-          "like": 3,
-          "tweet": 1
+          "like": 2
         },
         {
           "date": "2026-11-29",
@@ -627,11 +626,11 @@
         "follow": {
           "total": 3,
           "done": 0,
-          "failed": 2
+          "failed": 3
         },
         "like": {
-          "total": 84,
-          "done": 60,
+          "total": 83,
+          "done": 59,
           "failed": 2
         },
         "reply": {
@@ -645,17 +644,17 @@
           "failed": 3
         },
         "tweet": {
-          "total": 45,
-          "done": 42,
+          "total": 44,
+          "done": 41,
           "failed": 1
         }
       },
       "timeline": [
         {
           "date": "2026-11-28",
-          "like": 5,
+          "like": 4,
           "retweet": 2,
-          "tweet": 2
+          "tweet": 1
         },
         {
           "date": "2026-11-29",
@@ -718,14 +717,14 @@
       "engine": {
         "running": true,
         "total_planned": 14,
-        "pending": 2,
-        "executed": 12,
-        "consecutive_failures": 1,
+        "pending": 1,
+        "executed": 13,
+        "consecutive_failures": 2,
         "next_action": {
-          "id": "0b55a1b5-4145-43f4-9dc9-728441a5b44b",
-          "action_type": "follow",
+          "id": "7bc47465-377f-4469-90e0-99d98d3f5680",
+          "action_type": "like",
           "category": null,
-          "scheduled_time": "2026-12-05T21:21:09.440674"
+          "scheduled_time": "2026-12-05T21:38:36.284909"
         }
       },
       "campaign_status": {
@@ -741,7 +740,7 @@
         },
         {
           "action_type": "follow",
-          "status": "pending",
+          "status": "failed",
           "time": "2026-12-05T21:21:09.440674",
           "category": null,
           "source": "engine"
@@ -1054,7 +1053,7 @@
           "failed": 0
         },
         "reply": {
-          "total": 14,
+          "total": 13,
           "done": 0,
           "failed": 1
         },
