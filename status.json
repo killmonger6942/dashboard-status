@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:30:40.654461Z",
+  "generated_at": "2026-12-06T07:00:40.731967Z",
   "refresh_minutes": 30,
   "totals": {
     "accounts": 3,
@@ -219,7 +219,7 @@
         },
         "like": {
           "total": 90,
-          "done": 65,
+          "done": 67,
           "failed": 2
         },
         "reply": {
@@ -229,7 +229,7 @@
         },
         "retweet": {
           "total": 25,
-          "done": 17,
+          "done": 18,
           "failed": 1
         },
         "tweet": {
@@ -279,6 +279,11 @@
           "like": 6,
           "retweet": 1,
           "tweet": 4
+        },
+        {
+          "date": "2026-12-06",
+          "like": 2,
+          "retweet": 1
         }
       ],
       "campaign": {
@@ -299,14 +304,14 @@
       "engine": {
         "running": true,
         "total_planned": 11,
-        "pending": 11,
-        "executed": 0,
+        "pending": 8,
+        "executed": 3,
         "consecutive_failures": 0,
         "next_action": {
-          "id": "2bea7764-8da6-45ba-95bd-6ee87883fc33",
-          "action_type": "like",
+          "id": "86c9e4a2-c1f5-4e15-8ab7-f96cb76e4cde",
+          "action_type": "reply",
           "category": null,
-          "scheduled_time": "2026-12-06T12:03:17.914510"
+          "scheduled_time": "2026-12-06T12:37:20.623827"
         }
       },
       "campaign_status": {
@@ -371,21 +376,21 @@
         },
         {
           "action_type": "like",
-          "status": "pending",
+          "status": "done",
           "time": "2026-12-06T12:30:09.582790",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "retweet",
-          "status": "pending",
+          "status": "done",
           "time": "2026-12-06T12:25:54.582790",
           "category": null,
           "source": "engine"
         },
         {
           "action_type": "like",
-          "status": "pending",
+          "status": "done",
           "time": "2026-12-06T12:03:17.914510",
           "category": null,
           "source": "engine"
