@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:32:11.690311Z",
+  "generated_at": "2026-12-24T15:02:11.613660Z",
   "refresh_minutes": 30,
   "totals": {
     "accounts": 3,
@@ -220,7 +220,7 @@
         "like": {
           "total": 91,
           "done": 0,
-          "failed": 0
+          "failed": 1
         },
         "reply": {
           "total": 15,
@@ -257,14 +257,14 @@
       "engine": {
         "running": true,
         "total_planned": 16,
-        "pending": 3,
-        "executed": 13,
-        "consecutive_failures": 0,
+        "pending": 2,
+        "executed": 14,
+        "consecutive_failures": 1,
         "next_action": {
-          "id": "6a9567a7-d3a9-4458-9bc6-4e3485dfc37c",
+          "id": "ef844802-473f-4d1e-a758-cdbba1d8f122",
           "action_type": "like",
           "category": null,
-          "scheduled_time": "2026-12-24T20:15:09.209271"
+          "scheduled_time": "2026-12-24T20:43:55.026256"
         }
       },
       "campaign_status": {
@@ -322,7 +322,7 @@
         },
         {
           "action_type": "like",
-          "status": "pending",
+          "status": "failed",
           "time": "2026-12-24T20:15:09.209271",
           "category": null,
           "source": "engine"
