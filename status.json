@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:00:45.488285Z",
+  "generated_at": "2026-12-27T14:30:22.196250Z",
   "refresh_minutes": 30,
   "totals": {
     "accounts": 3,
@@ -257,15 +257,10 @@
       "engine": {
         "running": true,
         "total_planned": 12,
-        "pending": 1,
-        "executed": 11,
+        "pending": 0,
+        "executed": 12,
         "consecutive_failures": 3,
-        "next_action": {
-          "id": "42214eb8-1b46-470f-a52b-07f9a58b4fcc",
-          "action_type": "follow",
-          "category": null,
-          "scheduled_time": "2026-12-27T20:00:06.689713"
-        }
+        "next_action": null
       },
       "campaign_status": {
         "running": false
@@ -997,14 +992,14 @@
       "engine": {
         "running": true,
         "total_planned": 15,
-        "pending": 4,
-        "executed": 11,
+        "pending": 1,
+        "executed": 14,
         "consecutive_failures": 3,
         "next_action": {
-          "id": "0b59d52b-e3d7-419d-bc97-d3aadba3338f",
-          "action_type": "retweet",
-          "category": null,
-          "scheduled_time": "2026-12-27T19:37:02.495558"
+          "id": "305de363-673a-4976-8d09-58fb8dc17620",
+          "action_type": "tweet",
+          "category": "observation",
+          "scheduled_time": "2026-12-27T20:02:08.617709"
         }
       },
       "campaign_status": {
